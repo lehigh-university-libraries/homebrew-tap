@@ -5,20 +5,20 @@
 class Htr < Formula
   desc ""
   homepage "https://github.com/lehigh-university-libraries/htr"
-  version "0.26.1"
+  version "0.26.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lehigh-university-libraries/htr/releases/download/v0.26.1/htr_Darwin_x86_64.tar.gz"
-      sha256 "429dd7453bdaad3410367197256d6503d26c8bb5c04488b57a43d3b0ad2905ac"
+      url "https://github.com/lehigh-university-libraries/htr/releases/download/v0.26.2/htr_Darwin_x86_64.tar.gz"
+      sha256 "bdcaed45ce001440591727753062e6d98b75a4d2ad14e836365220d1fca6ed22"
 
       define_method(:install) do
         bin.install "htr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lehigh-university-libraries/htr/releases/download/v0.26.1/htr_Darwin_arm64.tar.gz"
-      sha256 "86178ec9b3bcd7394991885849689e09a8b30042bfef551db270de176da04cbc"
+      url "https://github.com/lehigh-university-libraries/htr/releases/download/v0.26.2/htr_Darwin_arm64.tar.gz"
+      sha256 "b8f5cbb360c6a011e908fc624a24658145684650029f17bbbdd007a546d10274"
 
       define_method(:install) do
         bin.install "htr"
@@ -28,15 +28,15 @@ class Htr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lehigh-university-libraries/htr/releases/download/v0.26.1/htr_Linux_x86_64.tar.gz"
-      sha256 "a56dcd640ddb1b050612a8d2d243e8b1d4d8c43d12927ee9ca94e4866b262d9d"
+      url "https://github.com/lehigh-university-libraries/htr/releases/download/v0.26.2/htr_Linux_x86_64.tar.gz"
+      sha256 "0c19a0240bb17305e8ad8f5a212ee8cbaf821e190952b5de5c70de4d786e85db"
       define_method(:install) do
         bin.install "htr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lehigh-university-libraries/htr/releases/download/v0.26.1/htr_Linux_arm64.tar.gz"
-      sha256 "656accd4e27cfbdd7823d4b38baea47693eb21defc16ea1571050b75a0e2a235"
+      url "https://github.com/lehigh-university-libraries/htr/releases/download/v0.26.2/htr_Linux_arm64.tar.gz"
+      sha256 "6fe85453e4afc5b346b6d30ba92819ee5806d0bc0acdad92196be5ff9854fd4f"
       define_method(:install) do
         bin.install "htr"
       end
